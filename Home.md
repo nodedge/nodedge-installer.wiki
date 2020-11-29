@@ -9,7 +9,7 @@ $ pip install --upgrade nodedge
 
 2. Copy/Paste resources files of nodedge in the nodedge package location... Ahem, we need to improve that.
 
-3. run main script
+3. Run main script
 
 4. Run FBS:
 ```
