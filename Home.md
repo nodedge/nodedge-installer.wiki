@@ -11,11 +11,11 @@ $ pip install --upgrade nodedge
 
 3. run main script
 
-4. Run FBS::
+4. Run FBS:
 ```
 $ fbs run
 ```
-5. If everything still goes on, you can build the binaries::
+5. If everything still goes on, you can build the binaries:
 ```
 $ fbs freeze
 ```
@@ -25,7 +25,7 @@ $ ./target/Nodedge/Nodedge.exe
 ```
 7. Currently resource files are not added to exe... so you need to copy/paste again resource in ./target/Nodedge/nodedge/
 
-8. Now you can build the installer::
+8. Now you can build the installer:
 ```
 $ fbs installer
 ```
