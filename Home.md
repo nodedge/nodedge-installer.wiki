@@ -19,7 +19,7 @@ $ fbs run
 ```
 $ fbs freeze
 ```
-6. Try to launch built Nodedge::
+6. Try to launch built Nodedge:
 ```
 $ ./target/Nodedge/Nodedge.exe
 ```
